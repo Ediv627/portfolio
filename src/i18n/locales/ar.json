@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "about": "نبذة عني",
+    "projects": "المشاريع",
+    "skills": "المهارات",
+    "contact": "تواصل معي",
+    "letsTalk": "دعنا نتحدث"
+  },
+  "hero": {
+    "greeting": "مرحباً، أنا",
+    "name": " اياد حمدي",
+    "tagline": "مطور واجهات إبداعي",
+    "description": "شغوف بإنشاء تجارب رقمية تمزج بين الفن والوظائف",
+    "viewWork": "شاهد أعمالي",
+    "getInTouch": "تواصل معي"
+  },
+  "about": {
+    "title": "نبذة عني",
+    "subtitle": "إنشاء تجارب رقمية",
+    "description": "أنا مطور واجهات شغوف بخبرة تزيد عن 5 سنوات في إنشاء تجارب رقمية جميلة وفعالة تركز على المستخدم. أجمع بين الخبرة التقنية والرؤية الإبداعية لبناء مواقع وتطبيقات لا تبدو مذهلة فحسب، بل تقدم أيضاً تجارب استثنائية للمستخدمين.",
+    "highlights": [
+      "أكثر من 1 سنوات من الخبرة في تطوير الواجهات",
+      "متخصص في React وTypeScript وتقنيات الويب الحديثة",
+      "تركيز قوي على تصميم UI/UX وتجربة المستخدم",
+      "سعر جيد مقارنة بجودة العمل"
+    ]
+  },
+  "projects": {
+    "title": "المشاريع المميزة",
+    "subtitle": "أحدث أعمالي",
+    "items": [
+      {
+        "title": " موقع مطعم",
+        "description": "موقع مطعم حديث ومتجاوب مبني بلغة HTML، يتميز بتحديثات القائمة والحجز عبر الإنترنت.",
+        "tech": ["HTML", "Css", "JS"],
+        "liveDemo": "العرض المباشر",
+        "sourceCode": "الكود المصدري",
+        "liveDemoUrl": "https://pizza-web-beta.vercel.app/",
+        "sourceCodeUrl": "https://github.com/Ediv627/pizza-web"
+      },
+      {
+        "title": "  موقع مستشفى",
+        "description": "موقع مستشفى حديث ومتجاوب مبني بلغة HTML، يتميز بحجز المواعيد وملفات تعريف الأطباء.",
+        "tech": ["HTML", "Css", "JS"],
+        "liveDemo": "العرض المباشر",
+        "sourceCode": "الكود المصدري",
+        "liveDemoUrl": "https://medstar-ten.vercel.app/",
+        "sourceCodeUrl": "https://github.com/Ediv627/medstar"
+      },
+      {
+        "title": "لوحة معلومات الطقس",
+        "description": "موقع مكتبة عصري ومتجاوب مبني باستخدام React و TypeScript، يتميز بفهرس الكتب وتسجيل المستخدمين.",
+        "tech": ["React", "TypeScript", "Scss", "Tailwind"],
+        "liveDemo": "العرض المباشر",
+        "sourceCode": "الكود المصدري",
+        "liveDemoUrl": "https://bookish-web-library-showcase.vercel.app/",
+        "sourceCodeUrl": "https://github.com/Ediv627/bookish-web-library-showcase"
+      }
+    ]
+  },
+  "skills": {
+    "title": "المهارات والخبرات",
+    "subtitle": "التقنيات التي أعمل بها",
+    "categories": [
+      {
+        "title": "الواجهة الأمامية",
+        "skills": [
+          { "name": "React", "level": 95 },
+          { "name": "TypeScript", "level": 90 },
+          { "name": "JavaScript", "level": 95 },
+          { "name": "HTML/CSS", "level": 98 }
+        ]
+      },
+      {
+        "title": "التصميم",
+        "skills": [
+          { "name": "Tailwind CSS", "level": 92 },
+          { "name": "Sass/SCSS", "level": 88 },
+          { "name": "CSS-in-JS", "level": 85 },
+          { "name": "التصميم المتجاوب", "level": 95 }
+        ]
+      },
+      {
+        "title": "الأدوات وأخرى",
+        "skills": [
+          { "name": "Git", "level": 90 },
+          { "name": "Webpack", "level": 85 },
+          { "name": "Node.js", "level": 80 },
+          { "name": "Figma", "level": 88 }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "دعنا نعمل معاً",
+    "subtitle": "تواصل معي",
+    "description": "أنا دائماً مهتم بالفرص الجديدة والمشاريع المثيرة. دعنا نناقش كيف يمكننا إحياء أفكارك.",
+    "form": {
+      "name": "اسمك",
+      "email": "بريدك الإلكتروني",
+      "subject": "الموضوع",
+      "message": "رسالتك",
+      "send": "إرسال الرسالة"
+    },
+    "info": {
+      "email": "eyadfergani10@gmail.com",
+      "phone": "0000000000",
+      "location": "Egypt.Kafr El Sheikh",
+      "socials": {
+        "github": "https://github.com/Ediv627",
+        "tiktok": "https://www.tiktok.com/@the_coder45",
+        "Youtube": "https://www.youtube.com/@TheCoder-o4y"
+      }
+    }
+  },
+  "footer": {
+    "description": "مطور واجهات إبداعي شغوف بإنشاء تجارب رقمية تمزج بين الفن والوظائف.",
+    "quickLinks": "روابط سريعة",
+    "connect": "تواصل",
+    "rights": "جميع الحقوق محفوظة.",
+    "madeWith": "صنع بـ",
+    "andCoffee": "والكثير من القهوة"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact",
+    "letsTalk": "Let's Talk"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Eyad Hamdy",
+    "tagline": "Creative Front-End Developer",
+    "description": "Passionate about crafting digital experiences that blend artistry with functionality",
+    "viewWork": "View My Work",
+    "getInTouch": "Get In Touch"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Crafting Digital Experiences",
+    "description": "I'm a passionate front-end developer with over 5 years of experience creating beautiful, functional, and user-centered digital experiences. I combine technical expertise with creative vision to build websites and applications that not only look stunning but also deliver exceptional user experiences.",
+    "highlights": [
+      "1+ years of front-end development experience",
+      "Specialized in React, TypeScript, and modern web technologies",
+      "Strong focus on UI/UX design and user experience",
+      "Good price comapred to the quality of work"
+    ]
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "My Latest Work",
+    "items": [
+      {
+        "title": "Restaurant Website",
+        "description": "A Modern and Responsive Restaurant Website built with HTML, featuring menu updates and online reservations.",
+        "tech": ["HTML", "Css", "JS"],
+        "liveDemo": "Live Demo",
+        "sourceCode": "Source Code",
+        "liveDemoUrl": "https://pizza-web-beta.vercel.app/",
+        "sourceCodeUrl": "https://github.com/Ediv627/pizza-web"
+      },
+      {
+        "title": "Hospital Wbsite",
+        "description": "A Modern and Responsive Hospital Website built with HTML, featuring appointment booking and doctor profiles.",
+        "tech": ["HTML", "Css", "JS"],
+        "liveDemo": "Live Demo",
+        "sourceCode": "Source Code",
+        "liveDemoUrl": "https://medstar-ten.vercel.app/",
+        "sourceCodeUrl": "https://github.com/Ediv627/medstar"
+      },
+      {
+        "title": "Library Website",
+        "description": "A Modern and Responsive Library Website built with React and Ts, featuring book catalog and user registration.",
+        "tech": ["React", "TypeScript", "Scss", "Tailwind"],
+        "liveDemo": "Live Demo",
+        "sourceCode": "Source Code",
+        "liveDemoUrl": "https://bookish-web-library-showcase.vercel.app/",
+        "sourceCodeUrl": "https://github.com/Ediv627/bookish-web-library-showcase"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "subtitle": "Technologies I Work With",
+    "categories": [
+      {
+        "title": "Frontend",
+        "skills": [
+          { "name": "React", "level": 95 },
+          { "name": "TypeScript", "level": 90 },
+          { "name": "JavaScript", "level": 95 },
+          { "name": "HTML/CSS", "level": 98 }
+        ]
+      },
+      {
+        "title": "Styling",
+        "skills": [
+          { "name": "Tailwind CSS", "level": 92 },
+          { "name": "Sass/SCSS", "level": 88 },
+          { "name": "CSS-in-JS", "level": 85 },
+          { "name": "Responsive Design", "level": 95 }
+        ]
+      },
+      {
+        "title": "Tools & Others",
+        "skills": [
+          { "name": "Git", "level": 90 },
+          { "name": "Firebase", "level": 85 },
+          { "name": "GSAP", "level": 70 },
+          { "name": "supabase", "level": 75 }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's Work Together",
+    "subtitle": "Get In Touch",
+    "description": "I'm always interested in new opportunities and exciting projects. Let's discuss how we can bring your ideas to life.",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "subject": "Subject",
+      "message": "Your Message",
+      "send": "Send Message"
+    },
+    "info": {
+      "email": "eyadfergani10@gmail.com",
+      "phone": "0000000000",
+      "location": "Egypt.Kafr El Sheikh",
+      "socials": {
+        "github": "https://github.com/Ediv627",
+        "tiktok": "https://www.tiktok.com/@the_coder45",
+        "Youtube": "https://www.youtube.com/@TheCoder-o4y"
+      }
+    }
+  },
+  "footer": {
+    "description": "Creative Front-End Developer passionate about crafting digital experiences that blend artistry with functionality.",
+    "quickLinks": "Quick Links",
+    "connect": "Connect",
+    "rights": "All rights reserved.",
+    "madeWith": "Made with",
+    "andCoffee": "and lots of coffee"
+  }
+}
